@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "$ROOT"
 
-if ! python3 -c "import yaml, jsonschema, referencing, pytest" >/dev/null 2>&1; then
+if ! python3 -c "import yaml, jsonschema, referencing, pytest, rfc3339_validator" >/dev/null 2>&1; then
   echo "ci-check: missing Python deps. Install with:" >&2
   echo "  python3 -m pip install -r requirements-dev.txt" >&2
   exit 1
