@@ -1,6 +1,6 @@
 # Synaptic Core API Specifications
 
-API specifications for the [Synaptic Core](https://github.com/SynapticFour/Synaptic-Core)
+API specifications for Synaptic Core
 scientific compute fabric — a domain-agnostic set of primitives for stable
 object identity, task execution, workflow orchestration, federated discovery,
 and provenance tracking.
@@ -44,7 +44,7 @@ Design informed by:
 
 ## Reference Implementation
 
-[Synaptic Core](https://github.com/SynapticFour/Synaptic-Core) (Rust, BUSL-1.1).
+Synaptic Core (Rust, BUSL-1.1, its repository is not public).
 
 **Synaptic Core stack:** see **[docs/ECOSYSTEM.md](docs/ECOSYSTEM.md)** for Synaptic-Core, sc-transport, and Synaptic-Core-Test.
 
